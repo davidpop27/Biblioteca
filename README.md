@@ -41,7 +41,6 @@ java Main
 📝 Exemplu de utilizare
 La pornire, aplicația vine pre-populată cu câteva date de test (Matematică, Literatură, Limbi Străine). Interfața în consolă va arăta astfel:
 
-Plaintext
 1. Afisare carti
 2. Adaugare carte
 3. Imprumut carte
