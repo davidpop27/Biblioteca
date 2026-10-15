@@ -1,48 +1,39 @@
-📚 Sistem de Gestiune Bibliotecă (Java)
-O aplicație consolă simplă și eficientă realizată în Java pentru gestionarea inventarului unei biblioteci, evidența împrumuturilor și administrarea categoriilor de cărți.
+# 📚 Library Management System (Java)
 
-🚀 Funcționalități
-Aplicația oferă un meniu interactiv cu următoarele opțiuni:
+A streamlined, console-based inventory and loan management system built in Java. The application provides an interactive menu for tracking book inventory, managing borrowings and returns, and categorizing literature efficiently using Java Collections.
 
-Afișare Cărți: Vizualizarea tuturor cărților disponibile, a categoriilor acestora și a numărului de exemplare.
+---
 
-Adăugare Carte: Introducerea de noi volume în baza de date a bibliotecii.
+## 🚀 Features
 
-Împrumut Carte: Scăderea stocului disponibil și atribuirea unei cărți unui utilizator.
+The application features a command-line interface (CLI) with the following capabilities:
 
-Returnare Carte: Actualizarea stocului la returnarea cărții de către o persoană.
+- **Browse Catalog:** Display all available books, their assigned genres/categories, and current stock counts.
+- **Add New Books:** Register new book titles, categories, and initial quantities into the library record.
+- **Borrow Book:** Decrement stock availability and assign a copy to a specific borrower.
+- **Return Book:** Increment stock count upon return and update the borrower's active loans.
+- **Prefix Search:** Fast query mechanism to locate titles matching leading characters/prefixes.
+- **Dynamic Reclassification:** Move existing titles between categories on the fly.
 
-Căutare după Prefix: Filtrarea rapidă a cărților folosind primele litere din titlu.
+---
 
-Transfer Categorie: Modificarea dinamica a categoriei unei cărți existente.
+## 🛠️ Architecture & Data Structures
 
-🛠️ Structura Proiectului
-Codul utilizează colectiile standard din Java pentru performanță optimă:
+The project relies on standard **Java Collections** to balance memory efficiency and lookup performance:
 
-HashMap: Pentru stocarea cărților și a evidenței împrumuturilor (căutare rapidă după cheie).
+- **`HashMap`**: Used for book registries and loan indexing, providing average $\mathcal{O}(1)$ time complexity for lookups.
+- **`ArrayList`**: Maintains ordered collections of library users and books currently assigned per individual.
+- **`HashSet`**: Guarantees uniqueness across dynamic book genres and categories.
 
-ArrayList: Pentru gestionarea listelor de persoane și a cărților per utilizator.
+---
 
-HashSet: Pentru menținerea unei liste unice de categorii.
+## 💻 Getting Started
 
-💻 Cum se rulează
-Asigură-te că ai Java JDK instalat (versiunea 8 sau mai recentă).
+### Prerequisites
+- Java Development Kit (JDK 8 or newer) installed.
 
-Descarcă fișierul Main.java (sau fișierele corespunzătoare).
-
-Compilează codul:
-
-Bash
-javac Main.java
-Rulează aplicația:
-
-Bash
-java Main
-📝 Exemplu de utilizare
-La pornire, aplicația vine pre-populată cu câteva date de test (Matematică, Literatură, Limbi Străine). Interfața în consolă va arăta astfel:
-
-1. Afisare carti
-2. Adaugare carte
-3. Imprumut carte
-...
-Alege o opțiune:
+### Compilation & Execution
+1. Clone the repository or download the source files:
+   ```bash
+   git clone [https://github.com/davidpop27/library-management.git](https://github.com/davidpop27/library-management.git)
+   cd library-management
